@@ -1,0 +1,11 @@
+geopandas
+joblib
+matplotlib
+networkx
+numpy
+pandas
+rasterio
+requests
+scikit-learn
+scipy
+shapely
