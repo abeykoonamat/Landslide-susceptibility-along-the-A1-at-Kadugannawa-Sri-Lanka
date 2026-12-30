@@ -15,7 +15,7 @@ This study assesses landslide susceptibility on the A1 (Colombo-Kandy road) betw
 | Elevation | Copernicus GLO-30 surface model, resampled bilinearly to a 30 m grid (UTM zone 44N) | downloaded by `01` |
 | Hourly rainfall | ERA5 (Hersbach et al., 2020) through Open-Meteo, at 7.25° N, 80.50° E, 1 January 1990 to 1 October 2026 | downloaded by `01` |
 | Roads, waterways, water bodies, buildings, A1 route | OpenStreetMap, extracted December 2026 | downloaded by `run_overpass.ps1` using `queries/` |
-| Landslide boundaries, Cyclone Ditwah | [ACCIMT (2025)](https://www.accimt.ac.lk/advancing-climate-resilience-through-geospatial-researchlandslides-mapping-ditwah-cyclone-2025/) | `data/landslides/` (you download it) |
+| Landslide boundaries, Cyclone Ditwah | [ACCIMT (2025)](https://www.accimt.ac.lk/advancing-climate-resilience-through-geospatial-researchlandslides-mapping-ditwah-cyclone-2025/) | `data/landslides/`|
 | Dated events | Compiled from local news reports, an NBRO field note and the Disaster Management Centre (DMC) of Sri Lanka | `data/labels/events.csv` |
 
 ACCIMT mapped the landslides from Sentinel-2 imagery acquired before (20 July to 20 November 2025) and after (30 November to 7 December 2025) the event.
